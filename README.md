@@ -1,5 +1,4 @@
-<!-- 배너 이미지를 docs/images/banner.png 에 넣은 뒤 아래 주석을 해제하세요 -->
-<!-- <p align="center"><img src="docs/images/banner.png" width="100%" alt="FLIPI Music banner"/></p> -->
+<p align="center"><img src="docs/images/banner.png" width="100%" alt="FLIPI Music banner"/></p>
 
 <h1 align="center">FLIPI Music</h1>
 
