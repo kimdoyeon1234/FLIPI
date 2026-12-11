@@ -42,10 +42,17 @@
 
 ## 실행 화면
 
+| 로그인 | 회원가입 | 홈 · 기분 / 날씨 추천 | 음악 검색 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/images/app-login.jpg" width="190"/> | <img src="docs/images/screen-signup.png" width="190"/> | <img src="docs/images/screen-home.png" width="190"/> | <img src="docs/images/screen-search.png" width="190"/> |
+
+| 플레이리스트 보관함 | 감정 일기 | 집중 타이머 · 통계 | 다른 사용자 프로필 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/images/screen-storage.png" width="190"/> | <img src="docs/images/screen-diary.png" width="190"/> | <img src="docs/images/screen-focus-timer.png" width="190"/> | <img src="docs/images/screen-user-profile.png" width="190"/> |
+
 <p align="center">
-  <img src="docs/images/app-login.jpg" width="260" alt="로그인 화면"/>
+  ▶️ <a href="https://youtu.be/jn3zm9n_R8o"><b>시연 영상 보기 (YouTube)</b></a>
 </p>
-<p align="center"><sub>실제 앱 로그인 화면</sub></p>
 
 ### 화면 설계 (Figma)
 
